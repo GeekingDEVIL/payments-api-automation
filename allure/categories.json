@@ -1,0 +1,8 @@
+[
+  {"name": "Contract violations", "matchedStatuses": ["failed"], "messageRegex": ".*does not conform.*|.*does not match schema.*"},
+  {"name": "Unexpected status code", "matchedStatuses": ["failed"], "messageRegex": "Expected HTTP .*"},
+  {"name": "Webhook not delivered", "matchedStatuses": ["failed"], "messageRegex": ".*Timed out .* waiting for webhook.*"},
+  {"name": "Response-time objective missed", "matchedStatuses": ["failed"], "messageRegex": ".*p95 .* exceeds .*"},
+  {"name": "Sandbox unavailable", "matchedStatuses": ["broken"], "traceRegex": ".*(ConnectError|ConnectTimeout).*"},
+  {"name": "Test defects", "matchedStatuses": ["broken"]}
+]
