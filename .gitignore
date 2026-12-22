@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+allure-results/
+allure-report/
+reports/
+.env
+.idea/
+.vscode/
+.DS_Store

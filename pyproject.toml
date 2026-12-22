@@ -1,0 +1,66 @@
+[project]
+name = "payments-api-automation"
+version = "1.0.0"
+description = "API test automation framework for a payments platform: layered clients, contract checks, webhook capture, Allure reporting."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+  "httpx>=0.27",
+  "pydantic>=2.9,<3",
+  "pydantic-settings>=2.6,<3",
+  "pytest>=8.3",
+  "pytest-xdist>=3.6",
+  "allure-pytest>=2.13",
+  "jsonschema>=4.23",
+  "faker>=30.0",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.8", "mypy>=1.13", "types-jsonschema"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+payments_api = ["schemas/*.json"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "W", "SIM", "PT"]
+ignore = ["PT011"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --alluredir=allure-results --junitxml=reports/junit.xml"
+markers = [
+  "smoke: minimal health and happy-path checks, run on every PR",
+  "regression: full functional coverage",
+  "negative: validation and error handling",
+  "auth: authentication and authorisation",
+  "idempotency: Idempotency-Key semantics",
+  "webhooks: webhook delivery, signature and retries",
+  "ledger: balances and transaction history",
+  "contract: responses validated against the published OpenAPI spec",
+  "resilience: fault injection and rate limiting",
+  "slo: response-time objectives",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+check_untyped_defs = true
+warn_unused_ignores = true
