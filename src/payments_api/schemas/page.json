@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paginated list envelope",
+  "type": "object",
+  "required": ["data", "meta"],
+  "additionalProperties": false,
+  "properties": {
+    "data": {"type": "array"},
+    "meta": {
+      "type": "object",
+      "required": ["limit", "offset", "total", "has_more"],
+      "additionalProperties": false,
+      "properties": {
+        "limit": {"type": "integer", "minimum": 1},
+        "offset": {"type": "integer", "minimum": 0},
+        "total": {"type": "integer", "minimum": 0},
+        "has_more": {"type": "boolean"}
+      }
+    }
+  }
+}
