@@ -5,6 +5,7 @@ from __future__ import annotations
 import contextlib
 import json
 import logging
+import re
 import time
 from typing import Any
 
@@ -16,8 +17,23 @@ log = logging.getLogger("payments_api")
 REDACTED_HEADERS = {"x-api-key", "x-admin-key", "authorization"}
 
 
+REDACTED_FIELDS = ("api_key", "admin_key", "secret", "signing_secret")
+_SECRET_FIELD = re.compile(r'("(?:' + "|".join(REDACTED_FIELDS) + r')"\s*:\s*")([^"]*)"')
+_KEY_TOKEN = re.compile(r"\bsk_(?:test|live)_[A-Za-z0-9_-]{8,}")
+
+
 def _redact(headers: httpx.Headers | dict[str, str]) -> dict[str, str]:
     return {k: ("***" if k.lower() in REDACTED_HEADERS else v) for k, v in dict(headers).items()}
+
+
+def _redact_body(text: str) -> str:
+    """Mask credentials in a serialised body before it is written to a report.
+
+    Reports are published, so an API key issued during a test must never appear in them: the key
+    is shown by its prefix only, which is still enough to tell merchants apart when reading a failure.
+    """
+    text = _SECRET_FIELD.sub(lambda m: f'{m.group(1)}{m.group(2)[:8]}***"', text)
+    return _KEY_TOKEN.sub(lambda m: m.group(0)[:8] + "***", text)
 
 
 class ApiResponse:
@@ -136,10 +152,10 @@ class ApiClient:
         record = (
             f"{req.method} {req.url}\n"
             f"Request headers: {json.dumps(_redact(req.headers), indent=2)}\n"
-            f"Request body:\n{body}\n\n"
+            f"Request body:\n{_redact_body(body)}\n\n"
             f"HTTP {raw.status_code} in {elapsed_ms:.0f} ms\n"
             f"Response headers: {json.dumps(dict(raw.headers), indent=2)}\n"
-            f"Response body:\n{resp_body}\n"
+            f"Response body:\n{_redact_body(resp_body)}\n"
         )
         allure.attach(
             record,
