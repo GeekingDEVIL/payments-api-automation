@@ -28,7 +28,7 @@ def test_merchant_can_read_own_identity(api: PaymentsApi) -> None:
     ("headers", "expected_message"),
     [
         ({}, "Missing X-API-Key header"),
-        ({"X-API-Key": "sk_test_definitely_not_a_key"}, "Invalid API key"),
+        ({"X-API-Key": "not-a-real-key-definitely"}, "Invalid API key"),
         ({"X-API-Key": ""}, "Missing X-API-Key header"),
     ],
     ids=["missing", "invalid", "empty"],
