@@ -30,7 +30,17 @@ def record(name: str, samples: list[float], budget_ms: int) -> None:
     )
 
 
+def warm_up(api: PaymentsApi, wallet: Wallet) -> None:
+    """One untimed call so the first sample is not paying for connection setup and cold caches.
+
+    With 20 samples the p95 is the slowest one, so a single cold request would fail the guard
+    on its own without telling us anything about the endpoint.
+    """
+    api.wallets.get(wallet.id).assert_status(200)
+
+
 def test_wallet_read_latency(api: PaymentsApi, usdt_wallet: Wallet, settings: Settings) -> None:
+    warm_up(api, usdt_wallet)
     samples = [
         api.wallets.get(usdt_wallet.id).assert_status(200).elapsed_ms for _ in range(settings.slo_samples)
     ]
@@ -38,6 +48,7 @@ def test_wallet_read_latency(api: PaymentsApi, usdt_wallet: Wallet, settings: Se
 
 
 def test_deposit_creation_latency(api: PaymentsApi, usdt_wallet: Wallet, settings: Settings) -> None:
+    warm_up(api, usdt_wallet)
     samples = [
         api.deposits.create(usdt_wallet.id, "1").assert_status(201).elapsed_ms
         for _ in range(settings.slo_samples)
@@ -50,6 +61,7 @@ def test_transaction_list_latency_with_history(
 ) -> None:
     for _ in range(30):
         api.simulate.confirm_deposit_ok(api.deposits.create_ok(usdt_wallet.id, "1").id)
+    warm_up(api, usdt_wallet)
     samples = [
         api.transactions.list(wallet_id=usdt_wallet.id, limit=50).assert_status(200).elapsed_ms
         for _ in range(settings.slo_samples)
