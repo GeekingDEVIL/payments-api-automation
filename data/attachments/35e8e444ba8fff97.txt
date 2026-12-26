@@ -1,0 +1,24 @@
+2026-12-26 08:40:19,326 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,327 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (7 ms)
+2026-12-26 08:40:19,347 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,348 INFO POST http://localhost:8000/v1/wallets -> 201 (15 ms)
+2026-12-26 08:40:19,420 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,420 INFO POST http://localhost:8000/v1/deposits -> 201 (72 ms)
+2026-12-26 08:40:19,446 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_13d745b09b0b963eca1b639e/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,447 INFO POST http://localhost:8000/v1/simulate/deposits/dep_13d745b09b0b963eca1b639e/confirm -> 200 (26 ms)
+2026-12-26 08:40:19,451 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_01fbd9916b72739df60a2ee7 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,452 INFO GET http://localhost:8000/v1/wallets/wal_01fbd9916b72739df60a2ee7 -> 200 (4 ms)
+2026-12-26 08:40:19,454 INFO HTTP Request: GET http://localhost:8000/v1/wallets "HTTP/1.1 401 Unauthorized"
+2026-12-26 08:40:19,455 INFO GET http://localhost:8000/v1/wallets -> 401 (3 ms)
+2026-12-26 08:40:19,461 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_nope "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:19,462 INFO GET http://localhost:8000/v1/wallets/wal_nope -> 404 (6 ms)
+2026-12-26 08:40:19,467 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 409 Conflict"
+2026-12-26 08:40:19,468 INFO POST http://localhost:8000/v1/wallets -> 409 (5 ms)
+2026-12-26 08:40:19,492 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 400 Bad Request"
+2026-12-26 08:40:19,493 INFO POST http://localhost:8000/v1/payouts -> 400 (25 ms)
+2026-12-26 08:40:19,523 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 422 Unprocessable Entity"
+2026-12-26 08:40:19,524 INFO POST http://localhost:8000/v1/payouts -> 422 (30 ms)
+2026-12-26 08:40:19,528 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 422 Unprocessable Entity"
+2026-12-26 08:40:19,529 INFO POST http://localhost:8000/v1/wallets -> 422 (5 ms)
+2026-12-26 08:40:19,533 INFO HTTP Request: GET http://localhost:8000/v1/wallets "HTTP/1.1 500 Internal Server Error"
+2026-12-26 08:40:19,534 INFO GET http://localhost:8000/v1/wallets -> 500 (5 ms)

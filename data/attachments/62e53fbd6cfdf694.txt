@@ -1,0 +1,20 @@
+2026-12-26 08:40:17,135 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:17,136 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (15 ms)
+2026-12-26 08:40:17,162 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:17,163 INFO POST http://localhost:8000/v1/wallets -> 201 (21 ms)
+2026-12-26 08:40:17,236 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:17,237 INFO POST http://localhost:8000/v1/deposits -> 201 (73 ms)
+2026-12-26 08:40:17,248 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_1bb1d38a0c3dd3a07bf16ee9/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:17,249 INFO POST http://localhost:8000/v1/simulate/deposits/dep_1bb1d38a0c3dd3a07bf16ee9/confirm -> 200 (11 ms)
+2026-12-26 08:40:17,252 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_ab96e9516a15fc2006b60235 "HTTP/1.1 200 OK"
+2026-12-26 08:40:17,253 INFO GET http://localhost:8000/v1/wallets/wal_ab96e9516a15fc2006b60235 -> 200 (4 ms)
+2026-12-26 08:40:17,280 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 201 Created"
+2026-12-26 08:40:17,280 INFO POST http://localhost:8000/v1/payouts -> 201 (26 ms)
+2026-12-26 08:40:17,318 INFO HTTP Request: POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/complete "HTTP/1.1 200 OK"
+2026-12-26 08:40:17,318 INFO POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/complete -> 200 (38 ms)
+2026-12-26 08:40:17,326 INFO HTTP Request: POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/fail "HTTP/1.1 409 Conflict"
+2026-12-26 08:40:17,327 INFO POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/fail -> 409 (8 ms)
+2026-12-26 08:40:17,332 INFO HTTP Request: POST http://localhost:8000/v1/payouts/po_e648b02012bc469bc796cc11/cancel "HTTP/1.1 409 Conflict"
+2026-12-26 08:40:17,333 INFO POST http://localhost:8000/v1/payouts/po_e648b02012bc469bc796cc11/cancel -> 409 (5 ms)
+2026-12-26 08:40:17,340 INFO HTTP Request: POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/complete "HTTP/1.1 200 OK"
+2026-12-26 08:40:17,340 INFO POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/complete -> 200 (7 ms)

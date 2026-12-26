@@ -1,0 +1,12 @@
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 201 (21 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/webhooks -> 201 (340 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/webhooks/whk_589e9e1e98fe54462ad0c8f9/test "HTTP/1.1 202 Accepted"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/webhooks/whk_589e9e1e98fe54462ad0c8f9/test -> 202 (27 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/webhooks/whk_589e9e1e98fe54462ad0c8f9/deliveries "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/webhooks/whk_589e9e1e98fe54462ad0c8f9/deliveries -> 200 (46 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/webhook-deliveries/whd_96e185ea2b599f72766f0378/retry "HTTP/1.1 202 Accepted"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/webhook-deliveries/whd_96e185ea2b599f72766f0378/retry -> 202 (126 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/webhooks/whk_589e9e1e98fe54462ad0c8f9/deliveries "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/webhooks/whk_589e9e1e98fe54462ad0c8f9/deliveries -> 200 (5 ms)

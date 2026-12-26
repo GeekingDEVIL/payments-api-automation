@@ -1,0 +1,30 @@
+GET http://localhost:8000/v1/wallets
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "x-sandbox-scenario": "malformed_json"
+}
+Request body:
+
+
+HTTP 200 in 3 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "16",
+  "content-type": "application/json",
+  "x-request-id": "req_175919d57cbf4a49",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "599"
+}
+Response body:
+{not: valid json

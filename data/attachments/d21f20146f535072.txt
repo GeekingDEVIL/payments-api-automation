@@ -1,0 +1,6 @@
+2026-12-26 08:40:15,822 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:15,823 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (12 ms)
+2026-12-26 08:40:15,846 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:15,847 INFO POST http://localhost:8000/v1/wallets -> 201 (18 ms)
+2026-12-26 08:40:15,853 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 422 Unprocessable Entity"
+2026-12-26 08:40:15,854 INFO POST http://localhost:8000/v1/deposits -> 422 (6 ms)

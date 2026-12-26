@@ -1,0 +1,2 @@
+2026-12-26 08:40:18,703 INFO HTTP Request: GET http://localhost:8000/v1/does-not-exist "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:18,704 INFO GET http://localhost:8000/v1/does-not-exist -> 404 (2 ms)

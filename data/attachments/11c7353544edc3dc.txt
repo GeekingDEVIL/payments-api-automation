@@ -1,0 +1,41 @@
+GET http://localhost:8000/v1/webhooks/whk_7fbf979eebe1a7994b2a6e9c
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 6 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:14 GMT",
+  "server": "uvicorn",
+  "content-length": "169",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_baf362a45c884a2d",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "593"
+}
+Response body:
+{
+  "data": {
+    "id": "whk_7fbf979eebe1a7994b2a6e9c",
+    "url": "https://example.com/hook",
+    "events": [
+      "*"
+    ],
+    "description": null,
+    "active": true,
+    "created_at": "2026-12-26T08:40:14.510048"
+  }
+}

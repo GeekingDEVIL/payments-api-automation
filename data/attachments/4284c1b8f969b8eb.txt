@@ -1,0 +1,52 @@
+2026-12-26 08:40:18,933 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,934 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (10 ms)
+2026-12-26 08:40:18,960 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,962 INFO POST http://localhost:8000/v1/wallets -> 201 (21 ms)
+2026-12-26 08:40:18,976 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,976 INFO POST http://localhost:8000/v1/deposits -> 201 (14 ms)
+2026-12-26 08:40:18,996 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_243ddf46810b7248f2c2c598/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:18,997 INFO POST http://localhost:8000/v1/simulate/deposits/dep_243ddf46810b7248f2c2c598/confirm -> 200 (20 ms)
+2026-12-26 08:40:19,004 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,005 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (7 ms)
+2026-12-26 08:40:19,014 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,014 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (8 ms)
+2026-12-26 08:40:19,019 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,019 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+2026-12-26 08:40:19,025 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,026 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+2026-12-26 08:40:19,035 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,035 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (9 ms)
+2026-12-26 08:40:19,041 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,041 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+2026-12-26 08:40:19,079 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,080 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (39 ms)
+2026-12-26 08:40:19,093 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,094 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (13 ms)
+2026-12-26 08:40:19,100 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,101 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+2026-12-26 08:40:19,104 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,105 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+2026-12-26 08:40:19,110 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,111 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+2026-12-26 08:40:19,119 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,120 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (8 ms)
+2026-12-26 08:40:19,126 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,127 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (7 ms)
+2026-12-26 08:40:19,133 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,134 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+2026-12-26 08:40:19,138 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,139 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+2026-12-26 08:40:19,151 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,151 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (12 ms)
+2026-12-26 08:40:19,165 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,166 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (14 ms)
+2026-12-26 08:40:19,172 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,173 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+2026-12-26 08:40:19,178 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,178 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+2026-12-26 08:40:19,183 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,183 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+2026-12-26 08:40:19,189 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,189 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+2026-12-26 08:40:19,194 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,194 INFO GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)

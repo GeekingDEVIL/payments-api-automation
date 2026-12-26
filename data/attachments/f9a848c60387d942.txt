@@ -1,0 +1,2 @@
+2026-12-26 08:40:19,542 INFO HTTP Request: GET http://localhost:8000/ready "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,543 INFO GET http://localhost:8000/ready -> 200 (4 ms)

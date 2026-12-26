@@ -1,0 +1,34 @@
+GET http://localhost:8000/v1/reports/transactions.csv?wallet_id=wal_10f286cbe004a8cef2a07670
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 10 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:17 GMT",
+  "server": "uvicorn",
+  "content-disposition": "attachment; filename=\"transactions-mch_6cf3464a04f68af021aad7c2.csv\"",
+  "content-type": "text/csv; charset=utf-8",
+  "vary": "Origin",
+  "x-request-id": "req_4605f1f519f84bac",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "594",
+  "transfer-encoding": "chunked"
+}
+Response body:
+id,created_at,wallet_id,currency,type,amount,balance_after,reference_type,reference_id,description
+txn_c29c14ef78a30f2f03425d54,2026-12-26T08:40:17.406034,wal_10f286cbe004a8cef2a07670,USDT,deposit,1000.00000000,1000.00000000,deposit,dep_00bc270e7c34dfc43b65f32b,Deposit dep_00bc270e7c34dfc43b65f32b confirmed
+txn_da6b9fb27093ce9e0bf23212,2026-12-26T08:40:17.436079,wal_10f286cbe004a8cef2a07670,USDT,payout,-100.50000000,899.50000000,payout,po_3bf3b3dc13e61e8870356dbe,Payout po_3bf3b3dc13e61e8870356dbe (incl. fee 0.50000000)
+

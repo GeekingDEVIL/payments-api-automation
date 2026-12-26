@@ -1,0 +1,47 @@
+POST http://localhost:8000/v1/deposits
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "67",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_aec866720fe2cdc237c3d261",
+  "amount": "0.000000001"
+}
+
+HTTP 422 in 4 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:14 GMT",
+  "server": "uvicorn",
+  "content-length": "210",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_9a1192ceb8a5467a",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "598"
+}
+Response body:
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "amount",
+        "message": "Decimal input should have no more than 8 decimal places"
+      }
+    ],
+    "request_id": "req_9a1192ceb8a5467a"
+  }
+}

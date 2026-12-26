@@ -1,0 +1,33 @@
+GET http://localhost:8000/v1/does-not-exist
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0"
+}
+Request body:
+
+
+HTTP 404 in 2 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "88",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_eb9a4903312144b2",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "error": {
+    "code": "not_found",
+    "message": "Not Found",
+    "request_id": "req_eb9a4903312144b2"
+  }
+}

@@ -1,0 +1,4 @@
+2026-12-26 08:40:21,899 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:21,900 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (37 ms)
+2026-12-26 08:40:21,934 INFO HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 422 Unprocessable Entity"
+2026-12-26 08:40:21,935 INFO POST http://localhost:8000/v1/webhooks -> 422 (27 ms)

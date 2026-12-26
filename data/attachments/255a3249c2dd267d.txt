@@ -1,0 +1,41 @@
+POST http://localhost:8000/v1/admin/merchants
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-admin-key": "***",
+  "content-length": "78",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "name": "Roberts, Braun and Brown 216a1af4",
+  "email": "qa-216a1af4@example.com"
+}
+
+HTTP 201 in 26 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "229",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_7911c5a24a284b62",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "data": {
+    "id": "mch_7b6a57bec14375c7d8801048",
+    "name": "Roberts, Braun and Brown 216a1af4",
+    "email": "qa-216a1af4@example.com",
+    "created_at": "2026-12-26T08:40:18.890180",
+    "api_key": "sk_test_***"
+  }
+}

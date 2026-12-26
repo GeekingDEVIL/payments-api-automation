@@ -1,0 +1,18 @@
+2026-12-26 08:40:14,289 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,290 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (10 ms)
+2026-12-26 08:40:14,314 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,314 INFO POST http://localhost:8000/v1/wallets -> 201 (18 ms)
+2026-12-26 08:40:14,425 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,425 INFO POST http://localhost:8000/v1/deposits -> 201 (110 ms)
+2026-12-26 08:40:14,437 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_c3099adcbd7995b9c81f672a/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,438 INFO POST http://localhost:8000/v1/simulate/deposits/dep_c3099adcbd7995b9c81f672a/confirm -> 200 (12 ms)
+2026-12-26 08:40:14,440 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_2a0deb2eeb5de93572dae4a0 "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,441 INFO GET http://localhost:8000/v1/wallets/wal_2a0deb2eeb5de93572dae4a0 -> 200 (3 ms)
+2026-12-26 08:40:14,502 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_2a0deb2eeb5de93572dae4a0 "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,503 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_2a0deb2eeb5de93572dae4a0 -> 200 (61 ms)
+2026-12-26 08:40:14,516 INFO HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,517 INFO POST http://localhost:8000/v1/webhooks -> 201 (13 ms)
+2026-12-26 08:40:14,524 INFO HTTP Request: GET http://localhost:8000/v1/webhooks/whk_7fbf979eebe1a7994b2a6e9c "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,524 INFO GET http://localhost:8000/v1/webhooks/whk_7fbf979eebe1a7994b2a6e9c -> 200 (6 ms)
+2026-12-26 08:40:14,535 INFO HTTP Request: POST http://localhost:8000/v1/webhooks/whk_7fbf979eebe1a7994b2a6e9c/test "HTTP/1.1 202 Accepted"
+2026-12-26 08:40:14,536 INFO POST http://localhost:8000/v1/webhooks/whk_7fbf979eebe1a7994b2a6e9c/test -> 202 (11 ms)

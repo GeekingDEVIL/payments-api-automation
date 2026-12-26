@@ -1,0 +1,4 @@
+2026-12-26 08:40:14,959 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,959 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (25 ms)
+2026-12-26 08:40:14,971 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:14,971 INFO POST http://localhost:8000/v1/deposits -> 404 (6 ms)

@@ -1,0 +1,47 @@
+POST http://localhost:8000/v1/deposits
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "58",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_90e02e58b7aaf8b29a945475",
+  "amount": "-1"
+}
+
+HTTP 422 in 6 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:15 GMT",
+  "server": "uvicorn",
+  "content-length": "185",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_ee953656d89242d4",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "598"
+}
+Response body:
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "amount",
+        "message": "Input should be greater than 0"
+      }
+    ],
+    "request_id": "req_ee953656d89242d4"
+  }
+}

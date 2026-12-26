@@ -1,0 +1,65 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-aa12f9fe3b0ae6f6",
+  "content-length": "168",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_ddaaae38e9ba47495edd8fe2",
+  "amount": "1",
+  "destination": {
+    "type": "bank",
+    "account_holder": "Mark Carlson",
+    "iban": "GB13RYJL51153220657334",
+    "bic": "PQUZGBFF"
+  }
+}
+
+HTTP 201 in 32 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "443",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_ef5e8f82fd7f4da2",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "data": {
+    "id": "po_77308f7b2053924ae6bc1815",
+    "wallet_id": "wal_ddaaae38e9ba47495edd8fe2",
+    "amount": "1",
+    "fee": "0.005",
+    "currency": "EUR",
+    "status": "processing",
+    "destination_type": "bank",
+    "destination": {
+      "type": "bank",
+      "account_holder": "Mark Carlson",
+      "iban": "GB13RYJL51153220657334",
+      "bic": "PQUZGBFF",
+      "bank_country": "GB"
+    },
+    "reference": null,
+    "tx_hash": null,
+    "failure_reason": null,
+    "metadata": null,
+    "created_at": "2026-12-26T08:40:18.672667",
+    "completed_at": null
+  }
+}

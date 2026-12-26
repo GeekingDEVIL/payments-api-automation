@@ -1,0 +1,50 @@
+POST http://localhost:8000/v1/simulate/deposits/dep_e2cf597018a6fb6b1eb4fb07/confirm
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "20",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "confirmations": 12
+}
+
+HTTP 200 in 45 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "424",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_3a2451f67dba41b0",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "597"
+}
+Response body:
+{
+  "data": {
+    "id": "dep_e2cf597018a6fb6b1eb4fb07",
+    "wallet_id": "wal_7e322c0b285a19edd98e3520",
+    "amount": "1000",
+    "currency": "EUR",
+    "status": "confirmed",
+    "address": "VA-8A22D0EE1AAB0EF8",
+    "tx_hash": "0xb7c032d47dc8c04e4552ec708d62942db4bbf2c42138b85950bab9cb28834888",
+    "confirmations": 12,
+    "reference": "test-funding",
+    "failure_reason": null,
+    "metadata": null,
+    "created_at": "2026-12-26T08:40:18.659813",
+    "confirmed_at": "2026-12-26T08:40:18.674020"
+  }
+}

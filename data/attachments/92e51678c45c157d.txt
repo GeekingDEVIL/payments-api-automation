@@ -1,0 +1,52 @@
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 201 (10 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/wallets -> 201 (21 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/deposits -> 201 (14 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_243ddf46810b7248f2c2c598/confirm "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/simulate/deposits/dep_243ddf46810b7248f2c2c598/confirm -> 200 (20 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (7 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (8 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (9 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (39 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (13 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (8 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (7 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (12 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (14 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (6 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (5 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84 -> 200 (4 ms)

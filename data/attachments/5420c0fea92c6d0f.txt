@@ -1,0 +1,12 @@
+2026-12-26 08:40:20,697 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,697 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (26 ms)
+2026-12-26 08:40:20,711 INFO HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,711 INFO POST http://localhost:8000/v1/webhooks -> 201 (8 ms)
+2026-12-26 08:40:20,722 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,723 INFO POST http://localhost:8000/v1/wallets -> 201 (11 ms)
+2026-12-26 08:40:20,735 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,736 INFO POST http://localhost:8000/v1/deposits -> 201 (13 ms)
+2026-12-26 08:40:20,781 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_afa5b18547017dda58e696d3/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,782 INFO POST http://localhost:8000/v1/simulate/deposits/dep_afa5b18547017dda58e696d3/confirm -> 200 (45 ms)
+2026-12-26 08:40:21,040 INFO HTTP Request: GET http://localhost:8000/v1/webhooks/whk_a0dec9147aa11cbdbfbcd6f1/deliveries "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,041 INFO GET http://localhost:8000/v1/webhooks/whk_a0dec9147aa11cbdbfbcd6f1/deliveries -> 200 (8 ms)

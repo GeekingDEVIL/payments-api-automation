@@ -1,0 +1,8 @@
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 201 (40 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/wallets -> 201 (12 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/deposits -> 201 (51 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_d21d46fa844946380df3fcf4/confirm "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/simulate/deposits/dep_d21d46fa844946380df3fcf4/confirm -> 200 (19 ms)

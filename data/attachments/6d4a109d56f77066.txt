@@ -1,0 +1,49 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-64edb4908c44acf8",
+  "content-length": "128",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_1086180506aa4efa62d0ca12",
+  "amount": "1",
+  "destination": {
+    "type": "crypto",
+    "address": "0x123456789012345678901234"
+  }
+}
+
+HTTP 422 in 16 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "172",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_fcc46d7e67b04bc3",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "invalid_crypto_address",
+    "message": "Address is not valid for USDT",
+    "details": {
+      "address": "0x123456789012345678901234"
+    },
+    "request_id": "req_fcc46d7e67b04bc3"
+  }
+}

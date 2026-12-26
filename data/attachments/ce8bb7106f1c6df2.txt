@@ -1,0 +1,32 @@
+GET http://localhost:8000/v1/reports/transactions.csv?wallet_id=wal_c9eae554bc2ea9b348c1b0fb
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 6 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:17 GMT",
+  "server": "uvicorn",
+  "content-disposition": "attachment; filename=\"transactions-mch_df62601001ce32a3bc372164.csv\"",
+  "content-type": "text/csv; charset=utf-8",
+  "vary": "Origin",
+  "x-request-id": "req_39af33dc0361474d",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "598",
+  "transfer-encoding": "chunked"
+}
+Response body:
+id,created_at,wallet_id,currency,type,amount,balance_after,reference_type,reference_id,description
+

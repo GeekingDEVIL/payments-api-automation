@@ -1,0 +1,38 @@
+POST http://localhost:8000/v1/admin/merchants
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "content-length": "78",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "name": "Pena, Wright and Roberts 2cad82ad",
+  "email": "qa-2cad82ad@example.com"
+}
+
+HTTP 401 in 3 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:12 GMT",
+  "server": "uvicorn",
+  "content-length": "125",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_6ce660ba919f4cc2",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "A valid admin key is required (X-Admin-Key)",
+    "request_id": "req_6ce660ba919f4cc2"
+  }
+}

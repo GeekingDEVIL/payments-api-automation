@@ -1,0 +1,172 @@
+2026-12-26 08:40:19,712 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,712 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (7 ms)
+2026-12-26 08:40:19,726 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,727 INFO POST http://localhost:8000/v1/wallets -> 201 (9 ms)
+2026-12-26 08:40:19,739 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,740 INFO POST http://localhost:8000/v1/deposits -> 201 (12 ms)
+2026-12-26 08:40:19,761 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_901b444bbfae912e40c953f5/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,762 INFO POST http://localhost:8000/v1/simulate/deposits/dep_901b444bbfae912e40c953f5/confirm -> 200 (21 ms)
+2026-12-26 08:40:19,769 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_52b41457eee8882dd3baf94a "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,770 INFO GET http://localhost:8000/v1/wallets/wal_52b41457eee8882dd3baf94a -> 200 (8 ms)
+2026-12-26 08:40:19,790 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,791 INFO POST http://localhost:8000/v1/deposits -> 201 (19 ms)
+2026-12-26 08:40:19,817 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_1f21138b7e8c4541af1c42b5/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,817 INFO POST http://localhost:8000/v1/simulate/deposits/dep_1f21138b7e8c4541af1c42b5/confirm -> 200 (26 ms)
+2026-12-26 08:40:19,894 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,895 INFO POST http://localhost:8000/v1/deposits -> 201 (76 ms)
+2026-12-26 08:40:19,902 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_1eebcb97acf43ccbf047b662/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,903 INFO POST http://localhost:8000/v1/simulate/deposits/dep_1eebcb97acf43ccbf047b662/confirm -> 200 (8 ms)
+2026-12-26 08:40:19,909 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,909 INFO POST http://localhost:8000/v1/deposits -> 201 (6 ms)
+2026-12-26 08:40:20,055 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_fb9ba2a6e00e1bf8ca552cb7/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,056 INFO POST http://localhost:8000/v1/simulate/deposits/dep_fb9ba2a6e00e1bf8ca552cb7/confirm -> 200 (146 ms)
+2026-12-26 08:40:20,170 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,171 INFO POST http://localhost:8000/v1/deposits -> 201 (115 ms)
+2026-12-26 08:40:20,195 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_5e027461db2c96dd3163680d/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,196 INFO POST http://localhost:8000/v1/simulate/deposits/dep_5e027461db2c96dd3163680d/confirm -> 200 (24 ms)
+2026-12-26 08:40:20,326 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,326 INFO POST http://localhost:8000/v1/deposits -> 201 (130 ms)
+2026-12-26 08:40:20,340 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_1d59cddcda03e2a23d0fa97e/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,341 INFO POST http://localhost:8000/v1/simulate/deposits/dep_1d59cddcda03e2a23d0fa97e/confirm -> 200 (14 ms)
+2026-12-26 08:40:20,351 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,352 INFO POST http://localhost:8000/v1/deposits -> 201 (11 ms)
+2026-12-26 08:40:20,377 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_218e689870f605b75180af7c/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,378 INFO POST http://localhost:8000/v1/simulate/deposits/dep_218e689870f605b75180af7c/confirm -> 200 (25 ms)
+2026-12-26 08:40:20,389 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,390 INFO POST http://localhost:8000/v1/deposits -> 201 (11 ms)
+2026-12-26 08:40:20,403 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_6cf56a852749af99f3bea60e/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,404 INFO POST http://localhost:8000/v1/simulate/deposits/dep_6cf56a852749af99f3bea60e/confirm -> 200 (14 ms)
+2026-12-26 08:40:20,430 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,431 INFO POST http://localhost:8000/v1/deposits -> 201 (26 ms)
+2026-12-26 08:40:20,458 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_df910a311d608176cb238142/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,459 INFO POST http://localhost:8000/v1/simulate/deposits/dep_df910a311d608176cb238142/confirm -> 200 (28 ms)
+2026-12-26 08:40:20,497 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,498 INFO POST http://localhost:8000/v1/deposits -> 201 (38 ms)
+2026-12-26 08:40:20,532 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_7c81dbef89d589da416e3676/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,533 INFO POST http://localhost:8000/v1/simulate/deposits/dep_7c81dbef89d589da416e3676/confirm -> 200 (34 ms)
+2026-12-26 08:40:20,544 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,545 INFO POST http://localhost:8000/v1/deposits -> 201 (11 ms)
+2026-12-26 08:40:20,564 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_cf8d824719d76bf2066f0f2f/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,565 INFO POST http://localhost:8000/v1/simulate/deposits/dep_cf8d824719d76bf2066f0f2f/confirm -> 200 (19 ms)
+2026-12-26 08:40:20,571 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,572 INFO POST http://localhost:8000/v1/deposits -> 201 (7 ms)
+2026-12-26 08:40:20,579 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_d56612ac0c6eac05c18a053b/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,580 INFO POST http://localhost:8000/v1/simulate/deposits/dep_d56612ac0c6eac05c18a053b/confirm -> 200 (7 ms)
+2026-12-26 08:40:20,589 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,589 INFO POST http://localhost:8000/v1/deposits -> 201 (9 ms)
+2026-12-26 08:40:20,598 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_42cded2fc231945759a3ea52/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,599 INFO POST http://localhost:8000/v1/simulate/deposits/dep_42cded2fc231945759a3ea52/confirm -> 200 (9 ms)
+2026-12-26 08:40:20,605 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,606 INFO POST http://localhost:8000/v1/deposits -> 201 (7 ms)
+2026-12-26 08:40:20,614 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_08344ec68381b787d6542b9e/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,615 INFO POST http://localhost:8000/v1/simulate/deposits/dep_08344ec68381b787d6542b9e/confirm -> 200 (8 ms)
+2026-12-26 08:40:20,621 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,622 INFO POST http://localhost:8000/v1/deposits -> 201 (6 ms)
+2026-12-26 08:40:20,629 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_c6d3fbda25457b3ae7c888d0/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,630 INFO POST http://localhost:8000/v1/simulate/deposits/dep_c6d3fbda25457b3ae7c888d0/confirm -> 200 (8 ms)
+2026-12-26 08:40:20,639 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,640 INFO POST http://localhost:8000/v1/deposits -> 201 (9 ms)
+2026-12-26 08:40:20,647 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_aa36a8b64a06d35fefa32ce1/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,648 INFO POST http://localhost:8000/v1/simulate/deposits/dep_aa36a8b64a06d35fefa32ce1/confirm -> 200 (7 ms)
+2026-12-26 08:40:20,654 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,655 INFO POST http://localhost:8000/v1/deposits -> 201 (6 ms)
+2026-12-26 08:40:20,669 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_53c5415d565b1b61038e4ddc/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,669 INFO POST http://localhost:8000/v1/simulate/deposits/dep_53c5415d565b1b61038e4ddc/confirm -> 200 (14 ms)
+2026-12-26 08:40:20,690 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,691 INFO POST http://localhost:8000/v1/deposits -> 201 (21 ms)
+2026-12-26 08:40:20,703 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_1af1168087cdedcab62191ca/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,704 INFO POST http://localhost:8000/v1/simulate/deposits/dep_1af1168087cdedcab62191ca/confirm -> 200 (12 ms)
+2026-12-26 08:40:20,717 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,718 INFO POST http://localhost:8000/v1/deposits -> 201 (13 ms)
+2026-12-26 08:40:20,727 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_bf954886514de51dee4a2bae/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,728 INFO POST http://localhost:8000/v1/simulate/deposits/dep_bf954886514de51dee4a2bae/confirm -> 200 (10 ms)
+2026-12-26 08:40:20,740 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,741 INFO POST http://localhost:8000/v1/deposits -> 201 (12 ms)
+2026-12-26 08:40:20,788 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_d4e3a0c106ccd82d5dbc07f2/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,789 INFO POST http://localhost:8000/v1/simulate/deposits/dep_d4e3a0c106ccd82d5dbc07f2/confirm -> 200 (48 ms)
+2026-12-26 08:40:20,797 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,798 INFO POST http://localhost:8000/v1/deposits -> 201 (8 ms)
+2026-12-26 08:40:20,805 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_0c4e1fd59f7cc905bd383d24/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,805 INFO POST http://localhost:8000/v1/simulate/deposits/dep_0c4e1fd59f7cc905bd383d24/confirm -> 200 (7 ms)
+2026-12-26 08:40:20,812 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,813 INFO POST http://localhost:8000/v1/deposits -> 201 (7 ms)
+2026-12-26 08:40:20,819 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_9e10e8a81566e87ff5e7a712/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,821 INFO POST http://localhost:8000/v1/simulate/deposits/dep_9e10e8a81566e87ff5e7a712/confirm -> 200 (8 ms)
+2026-12-26 08:40:20,827 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,828 INFO POST http://localhost:8000/v1/deposits -> 201 (6 ms)
+2026-12-26 08:40:20,834 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_43a8d1b3b9c318458cb42ac8/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,834 INFO POST http://localhost:8000/v1/simulate/deposits/dep_43a8d1b3b9c318458cb42ac8/confirm -> 200 (6 ms)
+2026-12-26 08:40:20,840 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,841 INFO POST http://localhost:8000/v1/deposits -> 201 (6 ms)
+2026-12-26 08:40:20,847 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_73da87a528f1ac6f6c803d40/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,848 INFO POST http://localhost:8000/v1/simulate/deposits/dep_73da87a528f1ac6f6c803d40/confirm -> 200 (7 ms)
+2026-12-26 08:40:20,854 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,854 INFO POST http://localhost:8000/v1/deposits -> 201 (6 ms)
+2026-12-26 08:40:20,887 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_351dfdc009d2ba06164358ad/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,888 INFO POST http://localhost:8000/v1/simulate/deposits/dep_351dfdc009d2ba06164358ad/confirm -> 200 (33 ms)
+2026-12-26 08:40:20,896 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,896 INFO POST http://localhost:8000/v1/deposits -> 201 (8 ms)
+2026-12-26 08:40:20,911 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_26e6ed9233fc06cfa826bd01/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,911 INFO POST http://localhost:8000/v1/simulate/deposits/dep_26e6ed9233fc06cfa826bd01/confirm -> 200 (14 ms)
+2026-12-26 08:40:20,929 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,929 INFO POST http://localhost:8000/v1/deposits -> 201 (17 ms)
+2026-12-26 08:40:20,955 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_bef8115efc7c374282025ee9/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,956 INFO POST http://localhost:8000/v1/simulate/deposits/dep_bef8115efc7c374282025ee9/confirm -> 200 (26 ms)
+2026-12-26 08:40:20,975 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,976 INFO POST http://localhost:8000/v1/deposits -> 201 (19 ms)
+2026-12-26 08:40:21,025 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_6c9d205955da51dcb2b200a5/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,025 INFO POST http://localhost:8000/v1/simulate/deposits/dep_6c9d205955da51dcb2b200a5/confirm -> 200 (49 ms)
+2026-12-26 08:40:21,067 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:21,067 INFO POST http://localhost:8000/v1/deposits -> 201 (41 ms)
+2026-12-26 08:40:21,161 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_9d0717eec43c892b28127281/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,161 INFO POST http://localhost:8000/v1/simulate/deposits/dep_9d0717eec43c892b28127281/confirm -> 200 (93 ms)
+2026-12-26 08:40:21,189 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:21,190 INFO POST http://localhost:8000/v1/deposits -> 201 (28 ms)
+2026-12-26 08:40:21,253 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_551934c68c6562b2725427bd/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,254 INFO POST http://localhost:8000/v1/simulate/deposits/dep_551934c68c6562b2725427bd/confirm -> 200 (63 ms)
+2026-12-26 08:40:21,299 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:21,300 INFO POST http://localhost:8000/v1/deposits -> 201 (46 ms)
+2026-12-26 08:40:21,395 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_e0ba05f919921a2b477d7dd2/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,396 INFO POST http://localhost:8000/v1/simulate/deposits/dep_e0ba05f919921a2b477d7dd2/confirm -> 200 (95 ms)
+2026-12-26 08:40:21,410 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_52b41457eee8882dd3baf94a "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,411 INFO GET http://localhost:8000/v1/wallets/wal_52b41457eee8882dd3baf94a -> 200 (14 ms)
+2026-12-26 08:40:21,428 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,429 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (17 ms)
+2026-12-26 08:40:21,458 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,459 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (29 ms)
+2026-12-26 08:40:21,535 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,537 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (77 ms)
+2026-12-26 08:40:21,542 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,544 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (7 ms)
+2026-12-26 08:40:21,631 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,632 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (86 ms)
+2026-12-26 08:40:21,636 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,637 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (4 ms)
+2026-12-26 08:40:21,640 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,641 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,644 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,645 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,649 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,650 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (4 ms)
+2026-12-26 08:40:21,653 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,654 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,658 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,659 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,662 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,663 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,666 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,667 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,726 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,727 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (59 ms)
+2026-12-26 08:40:21,733 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,734 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (6 ms)
+2026-12-26 08:40:21,760 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,761 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (26 ms)
+2026-12-26 08:40:21,827 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,829 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (66 ms)
+2026-12-26 08:40:21,833 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,833 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (4 ms)
+2026-12-26 08:40:21,837 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,838 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (3 ms)
+2026-12-26 08:40:21,900 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 "HTTP/1.1 200 OK"
+2026-12-26 08:40:21,901 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50 -> 200 (62 ms)

@@ -1,0 +1,18 @@
+2026-12-26 08:40:19,809 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,810 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (12 ms)
+2026-12-26 08:40:19,829 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,830 INFO POST http://localhost:8000/v1/wallets -> 201 (13 ms)
+2026-12-26 08:40:19,927 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,927 INFO POST http://localhost:8000/v1/wallets -> 201 (97 ms)
+2026-12-26 08:40:20,140 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,141 INFO POST http://localhost:8000/v1/wallets -> 201 (213 ms)
+2026-12-26 08:40:20,150 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,151 INFO POST http://localhost:8000/v1/wallets -> 201 (9 ms)
+2026-12-26 08:40:20,161 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:20,162 INFO POST http://localhost:8000/v1/wallets -> 201 (11 ms)
+2026-12-26 08:40:20,168 INFO HTTP Request: GET http://localhost:8000/v1/wallets?limit=2&offset=0 "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,169 INFO GET http://localhost:8000/v1/wallets?limit=2&offset=0 -> 200 (6 ms)
+2026-12-26 08:40:20,177 INFO HTTP Request: GET http://localhost:8000/v1/wallets?limit=2&offset=4 "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,178 INFO GET http://localhost:8000/v1/wallets?limit=2&offset=4 -> 200 (8 ms)
+2026-12-26 08:40:20,189 INFO HTTP Request: GET http://localhost:8000/v1/wallets?limit=2&offset=2 "HTTP/1.1 200 OK"
+2026-12-26 08:40:20,190 INFO GET http://localhost:8000/v1/wallets?limit=2&offset=2 -> 200 (12 ms)

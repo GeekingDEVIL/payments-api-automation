@@ -1,0 +1,63 @@
+GET http://localhost:8000/v1/transactions?wallet_id=wal_10f286cbe004a8cef2a07670
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 10 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:17 GMT",
+  "server": "uvicorn",
+  "content-length": "745",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_e5c48642696b44f6",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "593"
+}
+Response body:
+{
+  "data": [
+    {
+      "id": "txn_da6b9fb27093ce9e0bf23212",
+      "wallet_id": "wal_10f286cbe004a8cef2a07670",
+      "type": "payout",
+      "amount": "-100.5",
+      "balance_after": "899.5",
+      "currency": "USDT",
+      "reference_type": "payout",
+      "reference_id": "po_3bf3b3dc13e61e8870356dbe",
+      "description": "Payout po_3bf3b3dc13e61e8870356dbe (incl. fee 0.50000000)",
+      "created_at": "2026-12-26T08:40:17.436079"
+    },
+    {
+      "id": "txn_c29c14ef78a30f2f03425d54",
+      "wallet_id": "wal_10f286cbe004a8cef2a07670",
+      "type": "deposit",
+      "amount": "1000",
+      "balance_after": "1000",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_00bc270e7c34dfc43b65f32b",
+      "description": "Deposit dep_00bc270e7c34dfc43b65f32b confirmed",
+      "created_at": "2026-12-26T08:40:17.406034"
+    }
+  ],
+  "meta": {
+    "limit": 50,
+    "offset": 0,
+    "total": 2,
+    "has_more": false
+  }
+}

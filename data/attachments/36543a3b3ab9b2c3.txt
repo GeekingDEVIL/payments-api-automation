@@ -1,0 +1,51 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-dbea8df09dd567e9",
+  "content-length": "164",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_01fbd9916b72739df60a2ee7",
+  "amount": "999",
+  "destination": {
+    "type": "crypto",
+    "address": "0xe6cc6a6b3b1e305e1a8e6d2a5ec67e8dbe8fc288",
+    "network": "ERC20"
+  }
+}
+
+HTTP 422 in 30 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:19 GMT",
+  "server": "uvicorn",
+  "content-length": "249",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_d5492d69546f44b7",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "592"
+}
+Response body:
+{
+  "error": {
+    "code": "insufficient_funds",
+    "message": "Wallet wal_01fbd9916b72739df60a2ee7 has 1.00000000 USDT available; 1003.99500000 required",
+    "details": {
+      "available_balance": "1.00000000",
+      "required": "1003.99500000"
+    },
+    "request_id": "req_d5492d69546f44b7"
+  }
+}

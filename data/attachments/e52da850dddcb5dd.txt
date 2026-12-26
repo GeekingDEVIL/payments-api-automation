@@ -1,0 +1,18 @@
+2026-12-26 08:40:16,180 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,181 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (111 ms)
+2026-12-26 08:40:16,191 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,192 INFO POST http://localhost:8000/v1/wallets -> 201 (6 ms)
+2026-12-26 08:40:16,832 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,833 INFO POST http://localhost:8000/v1/deposits -> 201 (641 ms)
+2026-12-26 08:40:16,845 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_68d4a6da81c7aaa65d0d64fb/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:16,846 INFO POST http://localhost:8000/v1/simulate/deposits/dep_68d4a6da81c7aaa65d0d64fb/confirm -> 200 (13 ms)
+2026-12-26 08:40:16,905 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_adf845898528245650ef288c "HTTP/1.1 200 OK"
+2026-12-26 08:40:16,906 INFO GET http://localhost:8000/v1/wallets/wal_adf845898528245650ef288c -> 200 (59 ms)
+2026-12-26 08:40:16,953 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,953 INFO POST http://localhost:8000/v1/payouts -> 201 (46 ms)
+2026-12-26 08:40:16,958 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,959 INFO POST http://localhost:8000/v1/payouts -> 201 (5 ms)
+2026-12-26 08:40:16,966 INFO HTTP Request: GET http://localhost:8000/v1/payouts "HTTP/1.1 200 OK"
+2026-12-26 08:40:16,967 INFO GET http://localhost:8000/v1/payouts -> 200 (8 ms)
+2026-12-26 08:40:16,972 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_adf845898528245650ef288c "HTTP/1.1 200 OK"
+2026-12-26 08:40:16,973 INFO GET http://localhost:8000/v1/wallets/wal_adf845898528245650ef288c -> 200 (5 ms)

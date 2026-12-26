@@ -1,0 +1,41 @@
+POST http://localhost:8000/v1/admin/merchants
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-admin-key": "***",
+  "content-length": "77",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "name": "Kelly, Cannon and Clark e57cc2af",
+  "email": "qa-e57cc2af@example.com"
+}
+
+HTTP 201 in 4 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:19 GMT",
+  "server": "uvicorn",
+  "content-length": "228",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_d66ff53b601d4b1f",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "data": {
+    "id": "mch_644820f89f7e64caf7a985d9",
+    "name": "Kelly, Cannon and Clark e57cc2af",
+    "email": "qa-e57cc2af@example.com",
+    "created_at": "2026-12-26T08:40:20.128850",
+    "api_key": "sk_test_***"
+  }
+}

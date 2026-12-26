@@ -1,0 +1,36 @@
+DELETE http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 404 in 7 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "140",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_de21d1e610644772",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "598"
+}
+Response body:
+{
+  "error": {
+    "code": "not_found",
+    "message": "webhook endpoint 'whk_4a73a1d70c81035156e43574' was not found",
+    "request_id": "req_de21d1e610644772"
+  }
+}

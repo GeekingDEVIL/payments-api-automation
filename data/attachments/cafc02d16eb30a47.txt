@@ -1,0 +1,2 @@
+2026-12-26 08:40:13,762 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 422 Unprocessable Entity"
+2026-12-26 08:40:13,762 INFO POST http://localhost:8000/v1/admin/merchants -> 422 (2 ms)

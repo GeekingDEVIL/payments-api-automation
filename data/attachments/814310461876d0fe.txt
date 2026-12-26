@@ -1,0 +1,45 @@
+GET http://localhost:8000/v1/wallets
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "x-sandbox-scenario": "chaos_monkey"
+}
+Request body:
+
+
+HTTP 400 in 6 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:19 GMT",
+  "server": "uvicorn",
+  "content-length": "200",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_966555af154544bb",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "599"
+}
+Response body:
+{
+  "error": {
+    "code": "unknown_scenario",
+    "message": "Unknown scenario 'chaos_monkey'",
+    "details": {
+      "supported": [
+        "server_error",
+        "timeout",
+        "rate_limited",
+        "malformed_json"
+      ]
+    },
+    "request_id": "req_966555af154544bb"
+  }
+}

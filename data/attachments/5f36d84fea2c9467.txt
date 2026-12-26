@@ -1,0 +1,2 @@
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/health "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/health -> 200 (26 ms)

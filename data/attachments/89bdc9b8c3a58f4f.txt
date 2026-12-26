@@ -1,0 +1,5 @@
+samples=20
+p50=5.8 ms
+p95=38.5 ms
+max=38.5 ms
+budget p95<500 ms

@@ -1,0 +1,62 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-5494d8588c20cbd9",
+  "content-length": "162",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_abfa63a9953d9f77636a64ed",
+  "amount": "1",
+  "destination": {
+    "type": "crypto",
+    "address": "0xa7958c0eb9f5da0f82a4e0c49c37499089a03d54",
+    "network": "ERC20"
+  }
+}
+
+HTTP 201 in 14 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "420",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_36504ff6c6584397",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "data": {
+    "id": "po_e3bc9e0cca0cf2088ed46868",
+    "wallet_id": "wal_abfa63a9953d9f77636a64ed",
+    "amount": "1",
+    "fee": "0.005",
+    "currency": "USDT",
+    "status": "processing",
+    "destination_type": "crypto",
+    "destination": {
+      "type": "crypto",
+      "address": "0xa7958c0eb9f5da0f82a4e0c49c37499089a03d54",
+      "network": "ERC20"
+    },
+    "reference": null,
+    "tx_hash": null,
+    "failure_reason": null,
+    "metadata": null,
+    "created_at": "2026-12-26T08:40:16.795711",
+    "completed_at": null
+  }
+}

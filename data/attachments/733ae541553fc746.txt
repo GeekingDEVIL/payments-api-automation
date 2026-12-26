@@ -1,0 +1,54 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-5918db3058088019",
+  "content-length": "166",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_cb5d09fba3e6f27e2ee1aa5c",
+  "amount": "1",
+  "destination": {
+    "type": "bank",
+    "account_holder": "Adriana Molina",
+    "iban": "DE91991042536142785409",
+    "bic": "DEUT"
+  }
+}
+
+HTTP 422 in 3 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:17 GMT",
+  "server": "uvicorn",
+  "content-length": "209",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_665dbc765dcf4117",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "destination.bank.bic",
+        "message": "String should have at least 8 characters"
+      }
+    ],
+    "request_id": "req_665dbc765dcf4117"
+  }
+}

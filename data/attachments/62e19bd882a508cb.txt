@@ -1,0 +1,8 @@
+2026-12-26 08:40:21,724 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:21,724 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (722 ms)
+2026-12-26 08:40:21,752 INFO HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 201 Created"
+2026-12-26 08:40:21,753 INFO POST http://localhost:8000/v1/webhooks -> 201 (22 ms)
+2026-12-26 08:40:21,795 INFO HTTP Request: POST http://localhost:8000/v1/webhooks/whk_028a72755f0fcdae0454f932/test "HTTP/1.1 202 Accepted"
+2026-12-26 08:40:21,796 INFO POST http://localhost:8000/v1/webhooks/whk_028a72755f0fcdae0454f932/test -> 202 (42 ms)
+2026-12-26 08:40:23,051 INFO HTTP Request: GET http://localhost:8000/v1/webhooks/whk_028a72755f0fcdae0454f932/deliveries "HTTP/1.1 200 OK"
+2026-12-26 08:40:23,052 INFO GET http://localhost:8000/v1/webhooks/whk_028a72755f0fcdae0454f932/deliveries -> 200 (5 ms)

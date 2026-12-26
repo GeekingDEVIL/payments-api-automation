@@ -1,0 +1,12 @@
+2026-12-26 08:40:18,706 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,706 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (24 ms)
+2026-12-26 08:40:18,733 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,735 INFO POST http://localhost:8000/v1/wallets -> 201 (21 ms)
+2026-12-26 08:40:18,747 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,748 INFO POST http://localhost:8000/v1/deposits -> 201 (12 ms)
+2026-12-26 08:40:18,781 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_fe5a2051fe23572b74a874c1/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:18,782 INFO POST http://localhost:8000/v1/simulate/deposits/dep_fe5a2051fe23572b74a874c1/confirm -> 200 (33 ms)
+2026-12-26 08:40:18,790 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_1086180506aa4efa62d0ca12 "HTTP/1.1 200 OK"
+2026-12-26 08:40:18,791 INFO GET http://localhost:8000/v1/wallets/wal_1086180506aa4efa62d0ca12 -> 200 (8 ms)
+2026-12-26 08:40:18,806 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 422 Unprocessable Entity"
+2026-12-26 08:40:18,807 INFO POST http://localhost:8000/v1/payouts -> 422 (16 ms)

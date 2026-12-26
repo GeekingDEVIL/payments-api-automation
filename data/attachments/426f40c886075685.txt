@@ -1,0 +1,39 @@
+POST http://localhost:8000/v1/admin/merchants
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-admin-key": "***",
+  "content-length": "67",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "name": "Fields-Vargas d2d5db86",
+  "email": "qa-d2d5db86@example.com"
+}
+
+HTTP 409 in 16 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:12 GMT",
+  "server": "uvicorn",
+  "content-length": "145",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_27715bfd6ebe46ec",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "error": {
+    "code": "merchant_exists",
+    "message": "A merchant with email qa-d2d5db86@example.com already exists",
+    "request_id": "req_27715bfd6ebe46ec"
+  }
+}

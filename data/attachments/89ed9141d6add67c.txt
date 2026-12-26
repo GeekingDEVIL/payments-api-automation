@@ -1,0 +1,4 @@
+2026-12-26 08:40:18,855 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:18,855 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (8 ms)
+2026-12-26 08:40:18,866 INFO HTTP Request: GET http://localhost:8000/v1/wallets "HTTP/1.1 500 Internal Server Error"
+2026-12-26 08:40:18,867 INFO GET http://localhost:8000/v1/wallets -> 500 (5 ms)

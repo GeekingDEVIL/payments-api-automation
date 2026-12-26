@@ -1,0 +1,51 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-235b6310393dc12c",
+  "content-length": "170",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_f02cbb3e0da40e10b29dda9d",
+  "amount": "1",
+  "destination": {
+    "type": "bank",
+    "account_holder": "Richard Martin",
+    "iban": "DE55194131243327916433",
+    "bic": "HUETDEFF"
+  }
+}
+
+HTTP 422 in 12 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:17 GMT",
+  "server": "uvicorn",
+  "content-length": "167",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_6b2ab4447abb4f72",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "invalid_iban",
+    "message": "IBAN failed format or checksum validation",
+    "details": {
+      "iban": "DE55194131243327916433"
+    },
+    "request_id": "req_6b2ab4447abb4f72"
+  }
+}

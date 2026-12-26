@@ -1,0 +1,55 @@
+POST http://localhost:8000/v1/simulate/payouts/po_6039bebc8a89d712b0e8391a/fail
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "26",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "reason": "bank_rejected"
+}
+
+HTTP 200 in 36 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:20 GMT",
+  "server": "uvicorn",
+  "content-length": "451",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_2d2abd70d59e40f3",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "593"
+}
+Response body:
+{
+  "data": {
+    "id": "po_6039bebc8a89d712b0e8391a",
+    "wallet_id": "wal_c494e6fc8b3ce635e8e77d75",
+    "amount": "10",
+    "fee": "0.05",
+    "currency": "USDT",
+    "status": "failed",
+    "destination_type": "crypto",
+    "destination": {
+      "type": "crypto",
+      "address": "0x29afd4e697f30ddff3ea4ca630390f2e52d44e10",
+      "network": "ERC20"
+    },
+    "reference": null,
+    "tx_hash": null,
+    "failure_reason": "bank_rejected",
+    "metadata": null,
+    "created_at": "2026-12-26T08:40:20.509858",
+    "completed_at": "2026-12-26T08:40:20.538944"
+  }
+}

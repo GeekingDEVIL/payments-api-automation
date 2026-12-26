@@ -1,0 +1,40 @@
+POST http://localhost:8000/v1/simulate/payouts/po_e648b02012bc469bc796cc11/fail
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "30",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "reason": "simulated_failure"
+}
+
+HTTP 409 in 8 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "151",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_b24897f475934310",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "593"
+}
+Response body:
+{
+  "error": {
+    "code": "invalid_state",
+    "message": "Payout po_e648b02012bc469bc796cc11 is completed and cannot be failed",
+    "request_id": "req_b24897f475934310"
+  }
+}

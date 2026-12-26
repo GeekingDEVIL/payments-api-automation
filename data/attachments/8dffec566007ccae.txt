@@ -1,0 +1,48 @@
+POST http://localhost:8000/v1/webhooks
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "63",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "url": "https://example.com/hook",
+  "events": [
+    "payout.exploded"
+  ]
+}
+
+HTTP 422 in 5 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:21 GMT",
+  "server": "uvicorn",
+  "content-length": "149",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_54f1503a4ae7494c",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "599"
+}
+Response body:
+{
+  "error": {
+    "code": "unknown_event_type",
+    "message": "Unknown event types",
+    "details": {
+      "unknown": [
+        "payout.exploded"
+      ]
+    },
+    "request_id": "req_54f1503a4ae7494c"
+  }
+}

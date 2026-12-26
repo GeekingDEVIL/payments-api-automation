@@ -1,0 +1,22 @@
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 201 (55 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/webhooks -> 201 (48 ms)
+INFO     httpx:_client.py:1025 HTTP Request: DELETE http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee "HTTP/1.1 204 No Content"
+INFO     payments_api:http.py:130 DELETE http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee -> 204 (10 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee -> 200 (3 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/wallets -> 201 (25 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/deposits -> 201 (85 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_31a8d11a672462f7a1392dc5/confirm "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/simulate/deposits/dep_31a8d11a672462f7a1392dc5/confirm -> 200 (27 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/wallets/wal_39c9c505bafd365fc498dd36 "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/wallets/wal_39c9c505bafd365fc498dd36 -> 200 (3 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee/test "HTTP/1.1 202 Accepted"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee/test -> 202 (45 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/webhook-events "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/webhook-events -> 200 (5 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee/deliveries "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/webhooks/whk_93b6871b2169a09386821cee/deliveries -> 200 (5 ms)

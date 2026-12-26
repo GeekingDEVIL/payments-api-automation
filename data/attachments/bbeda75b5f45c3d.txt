@@ -1,0 +1,54 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-d0679d2198c6c76b",
+  "content-length": "153",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_4bb3baa246570b059f2a8601",
+  "amount": "1",
+  "destination": {
+    "type": "bank",
+    "account_holder": "Rhonda Melendez",
+    "iban": "1234",
+    "bic": "OBUIDEFF"
+  }
+}
+
+HTTP 422 in 7 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "211",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_c435858e75b542c5",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "destination.bank.iban",
+        "message": "String should have at least 15 characters"
+      }
+    ],
+    "request_id": "req_c435858e75b542c5"
+  }
+}

@@ -1,0 +1,4 @@
+2026-12-26 08:40:19,450 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:19,450 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (16 ms)
+2026-12-26 08:40:19,463 INFO HTTP Request: GET http://localhost:8000/v1/wallets "HTTP/1.1 400 Bad Request"
+2026-12-26 08:40:19,463 INFO GET http://localhost:8000/v1/wallets -> 400 (6 ms)

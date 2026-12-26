@@ -1,0 +1,36 @@
+GET http://localhost:8000/v1/wallets/wal_c6301b657ad511d48b258f58
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 404 in 61 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:12 GMT",
+  "server": "uvicorn",
+  "content-length": "130",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_73e93e3f2ad149d4",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "599"
+}
+Response body:
+{
+  "error": {
+    "code": "not_found",
+    "message": "wallet 'wal_c6301b657ad511d48b258f58' was not found",
+    "request_id": "req_73e93e3f2ad149d4"
+  }
+}

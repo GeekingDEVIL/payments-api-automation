@@ -1,0 +1,24 @@
+2026-12-26 08:40:14,176 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,177 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (11 ms)
+2026-12-26 08:40:14,204 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,205 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (21 ms)
+2026-12-26 08:40:14,307 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,308 INFO POST http://localhost:8000/v1/wallets -> 201 (96 ms)
+2026-12-26 08:40:14,412 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,413 INFO POST http://localhost:8000/v1/deposits -> 201 (104 ms)
+2026-12-26 08:40:14,503 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_94afa6ffe81b1a2740b1d652/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,504 INFO POST http://localhost:8000/v1/simulate/deposits/dep_94afa6ffe81b1a2740b1d652/confirm -> 200 (91 ms)
+2026-12-26 08:40:14,511 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_4b06b561f52bab9b1f3cd33d "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,512 INFO GET http://localhost:8000/v1/wallets/wal_4b06b561f52bab9b1f3cd33d -> 200 (7 ms)
+2026-12-26 08:40:14,570 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,571 INFO POST http://localhost:8000/v1/payouts -> 201 (58 ms)
+2026-12-26 08:40:15,013 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:15,013 INFO POST http://localhost:8000/v1/deposits -> 201 (441 ms)
+2026-12-26 08:40:15,018 INFO HTTP Request: GET http://localhost:8000/v1/payouts/po_6ee49d0a9ce8713bc95ebe9e "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:15,018 INFO GET http://localhost:8000/v1/payouts/po_6ee49d0a9ce8713bc95ebe9e -> 404 (5 ms)
+2026-12-26 08:40:15,280 INFO HTTP Request: GET http://localhost:8000/v1/deposits/dep_edf4aa3f002f6bdb6948af21 "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:15,281 INFO GET http://localhost:8000/v1/deposits/dep_edf4aa3f002f6bdb6948af21 -> 404 (262 ms)
+2026-12-26 08:40:15,817 INFO HTTP Request: POST http://localhost:8000/v1/simulate/payouts/po_6ee49d0a9ce8713bc95ebe9e/complete "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:15,818 INFO POST http://localhost:8000/v1/simulate/payouts/po_6ee49d0a9ce8713bc95ebe9e/complete -> 404 (536 ms)
+2026-12-26 08:40:15,826 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_edf4aa3f002f6bdb6948af21/confirm "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:15,827 INFO POST http://localhost:8000/v1/simulate/deposits/dep_edf4aa3f002f6bdb6948af21/confirm -> 404 (9 ms)

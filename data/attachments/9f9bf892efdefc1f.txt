@@ -1,0 +1,2 @@
+2026-12-26 08:40:19,558 INFO HTTP Request: GET http://localhost:8000/openapi.json "HTTP/1.1 200 OK"
+2026-12-26 08:40:19,568 INFO GET http://localhost:8000/openapi.json -> 200 (3 ms)

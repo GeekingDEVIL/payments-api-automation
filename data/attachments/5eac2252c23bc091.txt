@@ -1,0 +1,38 @@
+GET http://localhost:8000/v1/wallets/wal_8952bf55849f61b6fed96b84
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 7 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "155",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_f19ec56c5f88459d",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "584"
+}
+Response body:
+{
+  "data": {
+    "id": "wal_8952bf55849f61b6fed96b84",
+    "currency": "USDT",
+    "available_balance": "1000",
+    "pending_balance": "0",
+    "created_at": "2026-12-26T08:40:18.943716"
+  }
+}

@@ -1,0 +1,41 @@
+POST http://localhost:8000/v1/admin/merchants
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-admin-key": "***",
+  "content-length": "68",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "name": "Thompson-Perez 11806f2e",
+  "email": "qa-11806f2e@example.com"
+}
+
+HTTP 201 in 19 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:17 GMT",
+  "server": "uvicorn",
+  "content-length": "219",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_e836efdf2f294449",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "data": {
+    "id": "mch_6d54b4af937ebe4dda5cc410",
+    "name": "Thompson-Perez 11806f2e",
+    "email": "qa-11806f2e@example.com",
+    "created_at": "2026-12-26T08:40:18.291315",
+    "api_key": "sk_test_***"
+  }
+}

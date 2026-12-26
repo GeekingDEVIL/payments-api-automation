@@ -1,0 +1,37 @@
+POST http://localhost:8000/v1/admin/merchants/mch_8c0e71a2279e794594fd93ab/rotate-key
+Request headers: {
+  "host": "localhost:8000",
+  "content-length": "0",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-admin-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 10 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:14 GMT",
+  "server": "uvicorn",
+  "content-length": "231",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_58f35349ebd14b97",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "data": {
+    "id": "mch_8c0e71a2279e794594fd93ab",
+    "name": "Gonzales, Monroe and Moore d08dc843",
+    "email": "qa-d08dc843@example.com",
+    "created_at": "2026-12-26T08:40:14.170299",
+    "api_key": "sk_test_***"
+  }
+}

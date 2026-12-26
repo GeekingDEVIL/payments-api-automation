@@ -1,0 +1,411 @@
+GET http://localhost:8000/v1/transactions?wallet_id=wal_52b41457eee8882dd3baf94a&limit=50
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 86 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:21 GMT",
+  "server": "uvicorn",
+  "content-length": "10302",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_47bdef69f7624197",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "530"
+}
+Response body:
+{
+  "data": [
+    {
+      "id": "txn_b30b0aaf38c3669ab66a9c5b",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1030",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_e0ba05f919921a2b477d7dd2",
+      "description": "Deposit dep_e0ba05f919921a2b477d7dd2 confirmed",
+      "created_at": "2026-12-26T08:40:21.358211"
+    },
+    {
+      "id": "txn_28515c4d3eed7b7d74651a5e",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1029",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_551934c68c6562b2725427bd",
+      "description": "Deposit dep_551934c68c6562b2725427bd confirmed",
+      "created_at": "2026-12-26T08:40:21.193684"
+    },
+    {
+      "id": "txn_c1a98083bc750f276cefd925",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1028",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_9d0717eec43c892b28127281",
+      "description": "Deposit dep_9d0717eec43c892b28127281 confirmed",
+      "created_at": "2026-12-26T08:40:21.090976"
+    },
+    {
+      "id": "txn_7d471f296868a37ae5600d4d",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1027",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_6c9d205955da51dcb2b200a5",
+      "description": "Deposit dep_6c9d205955da51dcb2b200a5 confirmed",
+      "created_at": "2026-12-26T08:40:20.979531"
+    },
+    {
+      "id": "txn_196211c257a20809bba332b1",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1026",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_bef8115efc7c374282025ee9",
+      "description": "Deposit dep_bef8115efc7c374282025ee9 confirmed",
+      "created_at": "2026-12-26T08:40:20.934019"
+    },
+    {
+      "id": "txn_83d755b99fae9e54197e3ed8",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1025",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_26e6ed9233fc06cfa826bd01",
+      "description": "Deposit dep_26e6ed9233fc06cfa826bd01 confirmed",
+      "created_at": "2026-12-26T08:40:20.900083"
+    },
+    {
+      "id": "txn_834524b11d2eac7cedcdcfab",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1024",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_351dfdc009d2ba06164358ad",
+      "description": "Deposit dep_351dfdc009d2ba06164358ad confirmed",
+      "created_at": "2026-12-26T08:40:20.858566"
+    },
+    {
+      "id": "txn_ab2f1cd662e9f87356366d07",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1023",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_73da87a528f1ac6f6c803d40",
+      "description": "Deposit dep_73da87a528f1ac6f6c803d40 confirmed",
+      "created_at": "2026-12-26T08:40:20.844081"
+    },
+    {
+      "id": "txn_d3a8c944183c27c8662ebd02",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1022",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_43a8d1b3b9c318458cb42ac8",
+      "description": "Deposit dep_43a8d1b3b9c318458cb42ac8 confirmed",
+      "created_at": "2026-12-26T08:40:20.830993"
+    },
+    {
+      "id": "txn_7e16993be5e2ad33177f4534",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1021",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_9e10e8a81566e87ff5e7a712",
+      "description": "Deposit dep_9e10e8a81566e87ff5e7a712 confirmed",
+      "created_at": "2026-12-26T08:40:20.816225"
+    },
+    {
+      "id": "txn_8c463028309458fa797e5b3b",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1020",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_0c4e1fd59f7cc905bd383d24",
+      "description": "Deposit dep_0c4e1fd59f7cc905bd383d24 confirmed",
+      "created_at": "2026-12-26T08:40:20.801514"
+    },
+    {
+      "id": "txn_f377b7f4cd7bdb7f081b32b4",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1019",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_d4e3a0c106ccd82d5dbc07f2",
+      "description": "Deposit dep_d4e3a0c106ccd82d5dbc07f2 confirmed",
+      "created_at": "2026-12-26T08:40:20.782492"
+    },
+    {
+      "id": "txn_59f3e54f7af6dbb1b7c9862e",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1018",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_bf954886514de51dee4a2bae",
+      "description": "Deposit dep_bf954886514de51dee4a2bae confirmed",
+      "created_at": "2026-12-26T08:40:20.723071"
+    },
+    {
+      "id": "txn_2bb6372ea956a652cd152106",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1017",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_1af1168087cdedcab62191ca",
+      "description": "Deposit dep_1af1168087cdedcab62191ca confirmed",
+      "created_at": "2026-12-26T08:40:20.698978"
+    },
+    {
+      "id": "txn_5c17e0423bb9d3b90c1c0bbb",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1016",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_53c5415d565b1b61038e4ddc",
+      "description": "Deposit dep_53c5415d565b1b61038e4ddc confirmed",
+      "created_at": "2026-12-26T08:40:20.658639"
+    },
+    {
+      "id": "txn_7c4a84fd8e55caa2ed0c64dd",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1015",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_aa36a8b64a06d35fefa32ce1",
+      "description": "Deposit dep_aa36a8b64a06d35fefa32ce1 confirmed",
+      "created_at": "2026-12-26T08:40:20.643966"
+    },
+    {
+      "id": "txn_f24b8410ee393078ab277dde",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1014",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_c6d3fbda25457b3ae7c888d0",
+      "description": "Deposit dep_c6d3fbda25457b3ae7c888d0 confirmed",
+      "created_at": "2026-12-26T08:40:20.625296"
+    },
+    {
+      "id": "txn_30fbfed59d3f96066a521e7e",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1013",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_08344ec68381b787d6542b9e",
+      "description": "Deposit dep_08344ec68381b787d6542b9e confirmed",
+      "created_at": "2026-12-26T08:40:20.610059"
+    },
+    {
+      "id": "txn_0f24fa994c8c2668075e9383",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1012",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_42cded2fc231945759a3ea52",
+      "description": "Deposit dep_42cded2fc231945759a3ea52 confirmed",
+      "created_at": "2026-12-26T08:40:20.593278"
+    },
+    {
+      "id": "txn_d27309d9acc8f170da249773",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1011",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_d56612ac0c6eac05c18a053b",
+      "description": "Deposit dep_d56612ac0c6eac05c18a053b confirmed",
+      "created_at": "2026-12-26T08:40:20.575760"
+    },
+    {
+      "id": "txn_9e3b9b08d6a9bd689350c213",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1010",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_cf8d824719d76bf2066f0f2f",
+      "description": "Deposit dep_cf8d824719d76bf2066f0f2f confirmed",
+      "created_at": "2026-12-26T08:40:20.557196"
+    },
+    {
+      "id": "txn_9c402eb16afb2cfcfc85e04e",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1009",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_7c81dbef89d589da416e3676",
+      "description": "Deposit dep_7c81dbef89d589da416e3676 confirmed",
+      "created_at": "2026-12-26T08:40:20.504087"
+    },
+    {
+      "id": "txn_955d1f7cb896e9d37f1a492f",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1008",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_df910a311d608176cb238142",
+      "description": "Deposit dep_df910a311d608176cb238142 confirmed",
+      "created_at": "2026-12-26T08:40:20.449781"
+    },
+    {
+      "id": "txn_87cc97ae7042c84e32003f2f",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1007",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_6cf56a852749af99f3bea60e",
+      "description": "Deposit dep_6cf56a852749af99f3bea60e confirmed",
+      "created_at": "2026-12-26T08:40:20.397579"
+    },
+    {
+      "id": "txn_81216b6d971305cefb091c65",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1006",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_218e689870f605b75180af7c",
+      "description": "Deposit dep_218e689870f605b75180af7c confirmed",
+      "created_at": "2026-12-26T08:40:20.369257"
+    },
+    {
+      "id": "txn_b0c67fefcf56d48c54ce4c52",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1005",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_1d59cddcda03e2a23d0fa97e",
+      "description": "Deposit dep_1d59cddcda03e2a23d0fa97e confirmed",
+      "created_at": "2026-12-26T08:40:20.336343"
+    },
+    {
+      "id": "txn_2a5f7aeb3e5e8e481ca4131c",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1004",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_5e027461db2c96dd3163680d",
+      "description": "Deposit dep_5e027461db2c96dd3163680d confirmed",
+      "created_at": "2026-12-26T08:40:20.182356"
+    },
+    {
+      "id": "txn_04cf769c8797e7ae5df9b801",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1003",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_fb9ba2a6e00e1bf8ca552cb7",
+      "description": "Deposit dep_fb9ba2a6e00e1bf8ca552cb7 confirmed",
+      "created_at": "2026-12-26T08:40:19.913946"
+    },
+    {
+      "id": "txn_d03945a503d688f55176895f",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1002",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_1eebcb97acf43ccbf047b662",
+      "description": "Deposit dep_1eebcb97acf43ccbf047b662 confirmed",
+      "created_at": "2026-12-26T08:40:19.898792"
+    },
+    {
+      "id": "txn_97adb0b238e50c2fc38574a8",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1",
+      "balance_after": "1001",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_1f21138b7e8c4541af1c42b5",
+      "description": "Deposit dep_1f21138b7e8c4541af1c42b5 confirmed",
+      "created_at": "2026-12-26T08:40:19.810498"
+    },
+    {
+      "id": "txn_cbfabe28905f2c8505ab0f14",
+      "wallet_id": "wal_52b41457eee8882dd3baf94a",
+      "type": "deposit",
+      "amount": "1000",
+      "balance_after": "1000",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_901b444bbfae912e40c953f5",
+      "description": "Deposit dep_901b444bbfae912e40c953f5 confirmed",
+      "created_at": "2026-12-26T08:40:19.748474"
+    }
+  ],
+  "meta": {
+    "limit": 50,
+    "offset": 0,
+    "total": 31,
+    "has_more": false
+  }
+}

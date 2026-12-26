@@ -1,0 +1,12 @@
+2026-12-26 08:40:16,584 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,585 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (11 ms)
+2026-12-26 08:40:16,600 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,600 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (9 ms)
+2026-12-26 08:40:16,842 INFO HTTP Request: POST http://localhost:8000/v1/webhooks "HTTP/1.1 201 Created"
+2026-12-26 08:40:16,843 INFO POST http://localhost:8000/v1/webhooks -> 201 (236 ms)
+2026-12-26 08:40:16,902 INFO HTTP Request: GET http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574 "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:16,903 INFO GET http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574 -> 404 (59 ms)
+2026-12-26 08:40:16,910 INFO HTTP Request: DELETE http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574 "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:16,911 INFO DELETE http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574 -> 404 (7 ms)
+2026-12-26 08:40:16,969 INFO HTTP Request: POST http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574/test "HTTP/1.1 404 Not Found"
+2026-12-26 08:40:16,970 INFO POST http://localhost:8000/v1/webhooks/whk_4a73a1d70c81035156e43574/test -> 404 (59 ms)

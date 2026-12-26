@@ -1,0 +1,41 @@
+POST http://localhost:8000/v1/admin/merchants
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-admin-key": "***",
+  "content-length": "77",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "name": "Smith, Garcia and Mason e6393720",
+  "email": "qa-e6393720@example.com"
+}
+
+HTTP 201 in 10 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "228",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_6913aa8f742b4ca7",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'"
+}
+Response body:
+{
+  "data": {
+    "id": "mch_f1ca72edab09982cce828576",
+    "name": "Smith, Garcia and Mason e6393720",
+    "email": "qa-e6393720@example.com",
+    "created_at": "2026-12-26T08:40:18.410588",
+    "api_key": "sk_test_***"
+  }
+}

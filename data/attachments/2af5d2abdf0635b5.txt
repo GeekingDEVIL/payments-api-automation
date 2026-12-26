@@ -1,0 +1,6 @@
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 201 (25 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 401 Unauthorized"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 401 (3 ms)
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 401 Unauthorized"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 401 (2 ms)

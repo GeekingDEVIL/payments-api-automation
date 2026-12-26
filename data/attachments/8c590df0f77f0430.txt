@@ -1,0 +1,63 @@
+GET http://localhost:8000/v1/transactions?type=deposit
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 10 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "733",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_859e2b6194c04dbe",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "589"
+}
+Response body:
+{
+  "data": [
+    {
+      "id": "txn_0d7f8b35559d7b7b1f7860c7",
+      "wallet_id": "wal_6e3585342187aa823d85b858",
+      "type": "deposit",
+      "amount": "1000",
+      "balance_after": "1000",
+      "currency": "EUR",
+      "reference_type": "deposit",
+      "reference_id": "dep_bb97ff800d447bd8baf7dec6",
+      "description": "Deposit dep_bb97ff800d447bd8baf7dec6 confirmed",
+      "created_at": "2026-12-26T08:40:16.552652"
+    },
+    {
+      "id": "txn_45f575bd31cb19dfef2fc75a",
+      "wallet_id": "wal_e3bfa88c11fee08961214a4f",
+      "type": "deposit",
+      "amount": "1000",
+      "balance_after": "1000",
+      "currency": "USDT",
+      "reference_type": "deposit",
+      "reference_id": "dep_45b36e22746c10f8403ec9a1",
+      "description": "Deposit dep_45b36e22746c10f8403ec9a1 confirmed",
+      "created_at": "2026-12-26T08:40:16.513093"
+    }
+  ],
+  "meta": {
+    "limit": 50,
+    "offset": 0,
+    "total": 2,
+    "has_more": false
+  }
+}

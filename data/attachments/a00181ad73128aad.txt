@@ -1,0 +1,40 @@
+POST http://localhost:8000/v1/simulate/deposits/dep_edf4aa3f002f6bdb6948af21/confirm
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "20",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "confirmations": 12
+}
+
+HTTP 404 in 9 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:15 GMT",
+  "server": "uvicorn",
+  "content-length": "131",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_03ee006c70e941cb",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "596"
+}
+Response body:
+{
+  "error": {
+    "code": "not_found",
+    "message": "deposit 'dep_edf4aa3f002f6bdb6948af21' was not found",
+    "request_id": "req_03ee006c70e941cb"
+  }
+}

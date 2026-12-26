@@ -1,0 +1,49 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-b1321d88e82436dd",
+  "content-length": "144",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_59607fa00c1e62821dab470c",
+  "amount": "1",
+  "destination": {
+    "type": "crypto",
+    "address": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e"
+  }
+}
+
+HTTP 422 in 21 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "187",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_1f42719b02124e2c",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "invalid_crypto_address",
+    "message": "Address is not valid for BTC",
+    "details": {
+      "address": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e"
+    },
+    "request_id": "req_1f42719b02124e2c"
+  }
+}

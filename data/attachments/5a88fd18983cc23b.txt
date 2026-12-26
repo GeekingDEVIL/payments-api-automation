@@ -1,0 +1,4 @@
+INFO     httpx:_client.py:1025 HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+INFO     payments_api:http.py:130 POST http://localhost:8000/v1/admin/merchants -> 201 (15 ms)
+INFO     httpx:_client.py:1025 HTTP Request: GET http://localhost:8000/v1/webhook-event-types "HTTP/1.1 200 OK"
+INFO     payments_api:http.py:130 GET http://localhost:8000/v1/webhook-event-types -> 200 (5 ms)

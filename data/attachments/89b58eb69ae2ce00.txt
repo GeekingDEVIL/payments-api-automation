@@ -1,0 +1,51 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-145b0b50a1f0aff5",
+  "content-length": "178",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_ab5d9b81a72480a7a8311e12",
+  "amount": "1",
+  "destination": {
+    "type": "bank",
+    "account_holder": "Lindsay Montgomery",
+    "iban": "DE89 3704 0044 0532 0130 0",
+    "bic": "OXHODEFF"
+  }
+}
+
+HTTP 422 in 16 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "171",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_1fa02d33eae543ac",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "invalid_iban",
+    "message": "IBAN failed format or checksum validation",
+    "details": {
+      "iban": "DE89 3704 0044 0532 0130 0"
+    },
+    "request_id": "req_1fa02d33eae543ac"
+  }
+}

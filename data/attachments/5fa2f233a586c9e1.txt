@@ -1,0 +1,40 @@
+POST http://localhost:8000/v1/simulate/payouts/po_1f4e2d222eb9b6525d713d72/fail
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "30",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "reason": "simulated_failure"
+}
+
+HTTP 409 in 5 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "151",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_1fbf28e484d5413c",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "590"
+}
+Response body:
+{
+  "error": {
+    "code": "invalid_state",
+    "message": "Payout po_1f4e2d222eb9b6525d713d72 is cancelled and cannot be failed",
+    "request_id": "req_1fbf28e484d5413c"
+  }
+}

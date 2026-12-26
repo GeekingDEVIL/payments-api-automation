@@ -1,0 +1,65 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "qa-3e5d1b2251a8a01c",
+  "content-length": "169",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_59568e56144a883a7a4df177",
+  "amount": "1",
+  "destination": {
+    "type": "bank",
+    "account_holder": "Amy Reed",
+    "iban": "FR8492823039877633453720894",
+    "bic": "NFNRFRFF"
+  }
+}
+
+HTTP 201 in 25 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "444",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_82ed52f03cf04fd7",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "data": {
+    "id": "po_497e9510f5dd12f678202b4a",
+    "wallet_id": "wal_59568e56144a883a7a4df177",
+    "amount": "1",
+    "fee": "0.005",
+    "currency": "EUR",
+    "status": "processing",
+    "destination_type": "bank",
+    "destination": {
+      "type": "bank",
+      "account_holder": "Amy Reed",
+      "iban": "FR8492823039877633453720894",
+      "bic": "NFNRFRFF",
+      "bank_country": "FR"
+    },
+    "reference": null,
+    "tx_hash": null,
+    "failure_reason": null,
+    "metadata": null,
+    "created_at": "2026-12-26T08:40:17.236728",
+    "completed_at": null
+  }
+}

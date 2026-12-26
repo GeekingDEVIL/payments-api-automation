@@ -1,0 +1,47 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "idempotency-key": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+  "content-length": "162",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_bf7fc476b2fa24900224f7af",
+  "amount": "1",
+  "destination": {
+    "type": "crypto",
+    "address": "0x5210b351068915aff9fa64aef2cdefbd38a3dae3",
+    "network": "ERC20"
+  }
+}
+
+HTTP 400 in 5 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "139",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_b71df7df43a34ae9",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "idempotency_key_invalid",
+    "message": "Idempotency-Key must be at most 120 characters",
+    "request_id": "req_b71df7df43a34ae9"
+  }
+}

@@ -1,0 +1,6 @@
+2026-12-26 08:40:13,911 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:13,912 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (25 ms)
+2026-12-26 08:40:13,920 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 401 Unauthorized"
+2026-12-26 08:40:13,920 INFO POST http://localhost:8000/v1/admin/merchants -> 401 (3 ms)
+2026-12-26 08:40:13,923 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 401 Unauthorized"
+2026-12-26 08:40:13,923 INFO POST http://localhost:8000/v1/admin/merchants -> 401 (2 ms)

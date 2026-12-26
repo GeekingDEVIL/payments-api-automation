@@ -1,0 +1,51 @@
+POST http://localhost:8000/v1/deposits
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "57",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_a2bc8c29cb63230f01a65157",
+  "amount": "1"
+}
+
+HTTP 201 in 11 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:18 GMT",
+  "server": "uvicorn",
+  "content-length": "344",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_c2c902cf704349b6",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "593"
+}
+Response body:
+{
+  "data": {
+    "id": "dep_cbb7c081f25e6d25b2cc86cd",
+    "wallet_id": "wal_a2bc8c29cb63230f01a65157",
+    "amount": "1",
+    "currency": "USDT",
+    "status": "pending",
+    "address": "0x1ffa05a1472dbee8539e221350a77456ed40d874",
+    "tx_hash": null,
+    "confirmations": 0,
+    "reference": null,
+    "failure_reason": null,
+    "metadata": null,
+    "created_at": "2026-12-26T08:40:19.333151",
+    "confirmed_at": null
+  }
+}

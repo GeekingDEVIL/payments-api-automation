@@ -1,0 +1,6 @@
+2026-12-26 08:40:17,542 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:17,543 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (59 ms)
+2026-12-26 08:40:17,735 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:17,735 INFO POST http://localhost:8000/v1/wallets -> 201 (187 ms)
+2026-12-26 08:40:17,741 INFO HTTP Request: GET http://localhost:8000/v1/reports/transactions.csv?wallet_id=wal_c9eae554bc2ea9b348c1b0fb "HTTP/1.1 200 OK"
+2026-12-26 08:40:17,742 INFO GET http://localhost:8000/v1/reports/transactions.csv?wallet_id=wal_c9eae554bc2ea9b348c1b0fb -> 200 (6 ms)

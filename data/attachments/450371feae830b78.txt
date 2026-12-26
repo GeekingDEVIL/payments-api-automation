@@ -1,0 +1,46 @@
+POST http://localhost:8000/v1/payouts
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***",
+  "content-length": "162",
+  "content-type": "application/json"
+}
+Request body:
+{
+  "wallet_id": "wal_3900adba440fb6dbee93460c",
+  "amount": "1",
+  "destination": {
+    "type": "crypto",
+    "address": "0x5af02e675d333a64c5c7ab7eae0a2fa3385e0f56",
+    "network": "ERC20"
+  }
+}
+
+HTTP 400 in 5 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:16 GMT",
+  "server": "uvicorn",
+  "content-length": "150",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_4b96dc9f821844f1",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "error": {
+    "code": "idempotency_key_required",
+    "message": "The Idempotency-Key header is required for this endpoint",
+    "request_id": "req_4b96dc9f821844f1"
+  }
+}

@@ -1,0 +1,52 @@
+GET http://localhost:8000/v1/webhooks/whk_a0dec9147aa11cbdbfbcd6f1/deliveries
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 200 in 8 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:20 GMT",
+  "server": "uvicorn",
+  "content-length": "382",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_cacb6479b2414555",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "595"
+}
+Response body:
+{
+  "data": [
+    {
+      "id": "whd_fecd8b7a71631fe85bfdc604",
+      "endpoint_id": "whk_a0dec9147aa11cbdbfbcd6f1",
+      "event_id": "evt_3c69f82444bd1b26e7249dd2",
+      "attempt": 1,
+      "status": "success",
+      "response_status": 200,
+      "response_body": "ok",
+      "error": null,
+      "duration_ms": 8,
+      "created_at": "2026-12-26T08:40:20.779452",
+      "delivered_at": "2026-12-26T08:40:20.790800"
+    }
+  ],
+  "meta": {
+    "limit": 50,
+    "offset": 0,
+    "total": 1,
+    "has_more": false
+  }
+}

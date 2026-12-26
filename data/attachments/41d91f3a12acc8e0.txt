@@ -1,0 +1,42 @@
+GET http://localhost:8000/v1/wallets?limit=0&offset=0
+Request headers: {
+  "host": "localhost:8000",
+  "accept": "*/*",
+  "accept-encoding": "gzip, deflate",
+  "connection": "keep-alive",
+  "user-agent": "python-httpx/0.29.0",
+  "x-api-key": "***"
+}
+Request body:
+
+
+HTTP 422 in 5 ms
+Response headers: {
+  "date": "Sat, 26 Dec 2026 08:40:19 GMT",
+  "server": "uvicorn",
+  "content-length": "202",
+  "content-type": "application/json",
+  "vary": "Origin",
+  "x-request-id": "req_71bf8ea92b02478f",
+  "cache-control": "no-store",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "no-referrer",
+  "x-frame-options": "DENY",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "x-ratelimit-limit": "600",
+  "x-ratelimit-remaining": "599"
+}
+Response body:
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "query.limit",
+        "message": "Input should be greater than or equal to 1"
+      }
+    ],
+    "request_id": "req_71bf8ea92b02478f"
+  }
+}

@@ -1,0 +1,20 @@
+2026-12-26 08:40:14,954 INFO HTTP Request: POST http://localhost:8000/v1/admin/merchants "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,954 INFO POST http://localhost:8000/v1/admin/merchants -> 201 (21 ms)
+2026-12-26 08:40:14,966 INFO HTTP Request: POST http://localhost:8000/v1/wallets "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,967 INFO POST http://localhost:8000/v1/wallets -> 201 (7 ms)
+2026-12-26 08:40:14,977 INFO HTTP Request: POST http://localhost:8000/v1/deposits "HTTP/1.1 201 Created"
+2026-12-26 08:40:14,977 INFO POST http://localhost:8000/v1/deposits -> 201 (10 ms)
+2026-12-26 08:40:14,988 INFO HTTP Request: POST http://localhost:8000/v1/simulate/deposits/dep_150690165550060476408498/confirm "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,988 INFO POST http://localhost:8000/v1/simulate/deposits/dep_150690165550060476408498/confirm -> 200 (10 ms)
+2026-12-26 08:40:14,994 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_66b38d2693d8730c87096a32 "HTTP/1.1 200 OK"
+2026-12-26 08:40:14,994 INFO GET http://localhost:8000/v1/wallets/wal_66b38d2693d8730c87096a32 -> 200 (5 ms)
+2026-12-26 08:40:15,007 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 201 Created"
+2026-12-26 08:40:15,007 INFO POST http://localhost:8000/v1/payouts -> 201 (12 ms)
+2026-12-26 08:40:15,274 INFO HTTP Request: POST http://localhost:8000/v1/payouts "HTTP/1.1 201 Created"
+2026-12-26 08:40:15,275 INFO POST http://localhost:8000/v1/payouts -> 201 (266 ms)
+2026-12-26 08:40:15,532 INFO HTTP Request: POST http://localhost:8000/v1/simulate/payouts/po_643826bdc34642eb1b8a82e6/fail "HTTP/1.1 200 OK"
+2026-12-26 08:40:15,532 INFO POST http://localhost:8000/v1/simulate/payouts/po_643826bdc34642eb1b8a82e6/fail -> 200 (257 ms)
+2026-12-26 08:40:15,538 INFO HTTP Request: GET http://localhost:8000/v1/transactions?wallet_id=wal_66b38d2693d8730c87096a32 "HTTP/1.1 200 OK"
+2026-12-26 08:40:15,539 INFO GET http://localhost:8000/v1/transactions?wallet_id=wal_66b38d2693d8730c87096a32 -> 200 (6 ms)
+2026-12-26 08:40:15,560 INFO HTTP Request: GET http://localhost:8000/v1/wallets/wal_66b38d2693d8730c87096a32 "HTTP/1.1 200 OK"
+2026-12-26 08:40:15,561 INFO GET http://localhost:8000/v1/wallets/wal_66b38d2693d8730c87096a32 -> 200 (22 ms)
